@@ -1,0 +1,76 @@
+{
+  "orders": [
+    {
+      "orderID": "ORD-2024-001",
+      "product": "Lamp",
+      "status": "In Process",
+      "amount": "45.00"
+    },
+    {
+      "orderID": "ORD-2024-002",
+      "product": "Phone",
+      "status": "Shipped",
+      "amount": "200.00"
+    },
+    {
+      "orderID": "ORD-2024-003",
+      "product": "Tablet",
+      "status": "Shipped",
+      "amount": "300.00"
+    },
+    {
+      "orderID": "ORD-2024-004",
+      "product": "Chair",
+      "status": "In Process",
+      "amount": "70.00"
+    },
+    {
+      "orderID": "ORD-2024-005",
+      "product": "Desk",
+      "status": "Shipped",
+      "amount": "400.00"
+    },
+    {
+      "orderID": "ORD-2024-006",
+      "product": "Keyboard",
+      "status": "In Process",
+      "amount": "60.00"
+    },
+    {
+      "orderID": "ORD-2024-007",
+      "product": "Mouse",
+      "status": "Shipped",
+      "amount": "25.00"
+    },
+    {
+      "orderID": "ORD-2024-008",
+      "product": "Monitor",
+      "status": "In Process",
+      "amount": "250.00"
+    },
+    {
+      "orderID": "ORD-2024-009",
+      "product": "Printer",
+      "status": "Shipped",
+      "amount": "150.00"
+    },
+    {
+      "orderID": "ORD-2024-010",
+      "product": "Laptop",
+      "status": "In Process",
+      "amount": "1000.00"
+    },
+    {
+      "orderID": "ORD-2024-011",
+      "product": "Webcam",
+      "status": "Shipped",
+      "amount": "50.00"
+    },
+    {
+      "orderID": "ORD-2024-012",
+      "product": "Headphones",
+      "status": "In Process",
+      "amount": "75.00"
+    }
+  ]
+}
