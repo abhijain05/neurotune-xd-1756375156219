@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebDynpro xmlns="http://www.sap.com/wd/webdynpro">
+  <View name="HelloWorldView">
+    <Title>Hello World App</Title>
+    <FormContainer id="formContainer1">
+      <FormElement id="formElement1">
+        <Label id="label1" text="Enter your name:"/>
+        <InputField id="inputField1" value="{/userName}"/>
+      </FormElement>
+      <FormElement id="formElement2">
+        <Button id="button1" text="Say Hello" pressed="handleSayHello"/>
+      </FormElement>
+      <FormElement id="formElement3">
+        <TextView id="textView1" text="{/greeting}"/>
+      </FormElement>
+    </FormContainer>
+    <MessageArea id="messageArea1"/>
+  </View>
+  <Controller name="HelloWorldViewController">
+    <!-- Methods for UI interaction -->
+    <method name="handleSayHello">
+      <![CDATA[
+        // Get the user's name from the input field
+        String userName = wdContext.currentHelloWorldViewElement().getuserName();
+
+        // Create the greeting message
+        String greeting = "Hello, " + userName + "!";
+
+        // Set the greeting message to the TextView
+        wdContext.currentHelloWorldViewElement().setgreeting(greeting);
+      ]]>
+    </method>
+    <wdc:context name="HelloWorldView" type="HelloWorldView">
+      <wdc:attribute name="userName" type="string"/>
+      <wdc:attribute name="greeting" type="string"/>
+    </wdc:context>
+  </Controller>
+</WebDynpro>
